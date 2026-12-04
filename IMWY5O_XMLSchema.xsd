@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
 
-  <!-- ========================================== -->
+
   <!-- EGYSZERŰ TÍPUSOK (Simple Types / Mezők)   -->
-  <!-- ========================================== -->
+
   <xs:simpleType name="orajelGhzTipus">
     <xs:restriction base="xs:decimal">
       <xs:minExclusive value="0.0"/>
@@ -17,9 +17,9 @@
     </xs:restriction>
   </xs:simpleType>
 
-  <!-- ========================================== -->
+
   <!-- ÖSSZETETT TÍPUSOK (Complex Types / Elemek) -->
-  <!-- ========================================== -->
+  
   
   <!-- CPU típus -->
   <xs:complexType name="CPUTipus">
@@ -104,9 +104,9 @@
     <xs:attribute name="hattertar_id" type="xs:IDREF" use="required"/>
   </xs:complexType>
 
-  <!-- ========================================== -->
+
   <!-- GYÖKÉRELEM (Root Element)                  -->
-  <!-- ========================================== -->
+
   <xs:element name="PCAlkatreszek">
     <xs:complexType>
       <xs:sequence>
