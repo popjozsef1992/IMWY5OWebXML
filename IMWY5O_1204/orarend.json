@@ -1,0 +1,40 @@
+{
+  "orarend": {
+    "telefonszam": [
+      {
+        "tipus": "Mobil",
+        "szam": "+36 30 123 4567"
+      },
+      {
+        "tipus": "Munkahelyi",
+        "szam": "+36 46 565 111"
+      }
+    ],
+    "ora": [
+      {
+        "targy": "Adatbázisrendszerek",
+        "idopont": {
+          "nap": "hétfő",
+          "tol": 6,
+          "ig": 14
+        },
+        "helyszin": "Inf/103",
+        "oktato": "Dr. HO",
+        "szak": "PTI",
+        "tipus": "Gyakorlat"
+      },
+      {
+        "targy": "Web technológiák 1",
+        "idopont": {
+          "nap": "hétfő",
+          "tol": 14,
+          "ig": 16
+        },
+        "helyszin": "XXX. előadó",
+        "oktato": "AA",
+        "szak": "PTI BSc",
+        "tipus": "Előadás"
+      }
+    ]
+  }
+}

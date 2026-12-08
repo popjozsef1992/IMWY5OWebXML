@@ -1,0 +1,22 @@
+body{
+
+}
+header{
+width: fit-content;
+}
+.paragraph{
+font-weight:bold;
+font-size:large;
+}
+#area{
+width:400px;
+background-color: rgb(190,197,232);
+font-family: 'Tahoma', Geneva, Verdana, sns-serif;
+padding:1em;
+}
+.func-btn{
+margin-top: 1em;
+margin-right: 1em;
+margin-bottom: 1em;
+font-weight:bold;
+}

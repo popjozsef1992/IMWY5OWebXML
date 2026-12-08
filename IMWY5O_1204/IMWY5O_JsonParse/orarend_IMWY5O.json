@@ -1,0 +1,26 @@
+{
+  "orarend": {
+    "ora": [
+      {
+        "oktato": "Dr. HO",
+        "szak": "PTI",
+        "idopont": {
+          "tol": 6,
+          "ig": 14
+        },
+        "helyszin": "Inf/103"
+      },
+      {
+        "targy": "Web technológiák 1",
+        "oktato": "AA",
+        "szak": "PTI BSc",
+        "idopont": {
+          "tol": 14,
+          "nap": "hétfő",
+          "ig": 16
+        },
+        "helyszin": "XXX. előadó"
+      }
+    ]
+  }
+}

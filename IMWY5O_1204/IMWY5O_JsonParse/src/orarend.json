@@ -1,0 +1,28 @@
+{
+  "IMWY_orarend": {
+    "ora": [
+      {
+        "targy": "Web technológiák 1.",
+        "idopont": {
+          "nap": "Szerda",
+          "tol": "12:00",
+          "ig": "12:30"
+        },
+        "helyszin": "Inf/101",
+        "oktato": "Dr. Bednarik László",
+        "szak": "MI, PTI",
+        "tipus": "Gyk."
+      },
+      {
+        "targy": "Web technológiák 1. Gyak ",
+        "idopont": {
+          "nap": "Szerda",
+          "tol": "14:00",
+          "ig": "15:30"
+        },
+        "helyszin": "Inf/103",
+        "oktato": "Dr. Bednarik László"
+      }
+    ]
+  }
+}
