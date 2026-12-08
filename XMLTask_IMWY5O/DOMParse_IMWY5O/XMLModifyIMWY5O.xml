@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PCAlkatrészek xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="IMWY5O_XMLSchema.xsd">
+        
+    <!-- CPU tesztek -->
+        
+    <CPUteszt cpu_id="C001" teszt_id="T001">
+                
+        <tesztelesi_datum>
+                        
+            <ev>2026</ev>
+                        
+            <honap>11</honap>
+                        
+            <nap>10</nap>
+                    
+        </tesztelesi_datum>
+                
+        <teszt_nev>Cinebench R23</teszt_nev>
+                
+        <eredmeny>12500</eredmeny>
+            
+    </CPUteszt>
+        
+    <CPUteszt cpu_id="C002" teszt_id="T002">
+                
+        <tesztelesi_datum>
+                        
+            <ev>2026</ev>
+                        
+            <honap>11</honap>
+                        
+            <nap>15</nap>
+                    
+        </tesztelesi_datum>
+                
+        <teszt_nev>Cinebench R23</teszt_nev>
+                
+        <eredmeny>15000</eredmeny>
+            
+    </CPUteszt>
+        
+    <CPUteszt cpu_id="C001" teszt_id="T003">
+                
+        <tesztelesi_datum>
+                        
+            <ev>2026</ev>
+                        
+            <honap>12</honap>
+                        
+            <nap>5</nap>
+                    
+        </tesztelesi_datum>
+                
+        <teszt_nev>Geekbench 6</teszt_nev>
+                
+        <eredmeny>8500</eredmeny>
+            
+    </CPUteszt>
+        
+    <!-- Processzorok -->
+        
+    <CPU cpu_id="C001">
+                
+        <model>Ryzen 5 5600</model>
+                
+        <gyarto>AMD</gyarto>
+                
+        <foglalat_tipus>AM4</foglalat_tipus>
+                
+        <magok_szama>6</magok_szama>
+                
+        <orajel_ghz>3.9</orajel_ghz>
+            
+    </CPU>
+        
+    <CPU cpu_id="C002">
+                
+        <model>Ryzen 7 5700G</model>
+                
+        <gyarto>AMD</gyarto>
+                
+        <foglalat_tipus>AM4</foglalat_tipus>
+                
+        <magok_szama>8</magok_szama>
+                
+        <orajel_ghz>3.8</orajel_ghz>
+            
+    </CPU>
+        
+    <CPU cpu_id="C003">
+                
+        <model>Core i5-12400</model>
+                
+        <gyarto>Intel</gyarto>
+                
+        <foglalat_tipus>LGA1700</foglalat_tipus>
+                
+        <magok_szama>6</magok_szama>
+                
+        <orajel_ghz>2.5</orajel_ghz>
+            
+    </CPU>
+        
+    <!-- Gyári CPU hűtők -->
+        
+    <CPUhűtő cpu_huto_id="CH001" cpu_id="C001">
+                
+        <gyarto>AMD</gyarto>
+                
+        <tipus>Wraith Stealth</tipus>
+                
+        <rpm>2500</rpm>
+            
+    </CPUhűtő>
+        
+    <CPUhűtő cpu_huto_id="CH002" cpu_id="C002">
+                
+        <gyarto>AMD</gyarto>
+                
+        <tipus>Wraith Spire</tipus>
+                
+        <rpm>3200</rpm>
+            
+    </CPUhűtő>
+        
+    <CPUhűtő cpu_huto_id="CH003" cpu_id="C003">
+                
+        <gyarto>Intel</gyarto>
+                
+        <tipus>Laminar RM1</tipus>
+                
+        <rpm>3000</rpm>
+            
+    </CPUhűtő>
+        
+    <!-- Alaplapok -->
+        
+    <Alaplap alaplap_id="A001">
+                
+        <model>PRIME B450M-A II</model>
+                
+        <gyarto>ASUS</gyarto>
+                
+        <cpu_foglalat>AM4</cpu_foglalat>
+                
+        <memoria_foglalat>DDR4</memoria_foglalat>
+                
+        <hattertar_csatlakozo>SATA</hattertar_csatlakozo>
+            
+    </Alaplap>
+        
+    <Alaplap alaplap_id="A002">
+                
+        <model>B550-A PRO</model>
+                
+        <gyarto>MSI</gyarto>
+                
+        <cpu_foglalat>AM4</cpu_foglalat>
+                
+        <memoria_foglalat>DDR4</memoria_foglalat>
+                
+        <hattertar_csatlakozo>M.2</hattertar_csatlakozo>
+            
+    </Alaplap>
+        
+    <Alaplap alaplap_id="A003">
+                
+        <model>B760 GAMING X</model>
+                
+        <gyarto>Gigabyte</gyarto>
+                
+        <cpu_foglalat>LGA1700</cpu_foglalat>
+                
+        <memoria_foglalat>DDR5</memoria_foglalat>
+                
+        <hattertar_csatlakozo>M.2</hattertar_csatlakozo>
+            
+    </Alaplap>
+        
+    <!-- Háttértárak -->
+        
+    <Háttértár hattertar_id="H001">
+                
+        <kapacitas>1000</kapacitas>
+                
+        <gyarto>Samsung</gyarto>
+                
+        <csatlakozo>SATA</csatlakozo>
+            
+    </Háttértár>
+        
+    <Háttértár hattertar_id="H002">
+                
+        <kapacitas>2000</kapacitas>
+                
+        <gyarto>Kingston</gyarto>
+                
+        <csatlakozo>M.2</csatlakozo>
+            
+    </Háttértár>
+        
+    <Háttértár hattertar_id="H003">
+                
+        <kapacitas>500</kapacitas>
+                
+        <gyarto>Western Digital</gyarto>
+                
+        <csatlakozo>M.2</csatlakozo>
+            
+    </Háttértár>
+        
+    <!-- Memóriák -->
+        
+    <Memória mem_id="M001">
+                
+        <gyarto>Kingston</gyarto>
+                
+        <kapacitas>32</kapacitas>
+                
+        <foglalat_tipus>DDR4</foglalat_tipus>
+                
+        <orajel>3200</orajel>
+            
+    </Memória>
+        
+    <Memória mem_id="M002">
+                
+        <gyarto>Corsair</gyarto>
+                
+        <kapacitas>32</kapacitas>
+                
+        <foglalat_tipus>DDR4</foglalat_tipus>
+                
+        <orajel>3600</orajel>
+            
+    </Memória>
+        
+    <Memória mem_id="M003">
+                
+        <gyarto>G.Skill</gyarto>
+                
+        <kapacitas>32</kapacitas>
+                
+        <foglalat_tipus>DDR5</foglalat_tipus>
+                
+        <orajel>6000</orajel>
+            
+    </Memória>
+    
+</PCAlkatrészek>
