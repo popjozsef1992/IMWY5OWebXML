@@ -1,0 +1,355 @@
+<?xml version='1.0' encoding='utf-8'?>
+<IMWY5O_orarend>
+    <ora id="1" típus="Nincs megadva">
+        <kurzusnev>Multimédia rendszerek</kurzusnev>
+        <idopont>
+            <nap>2026-09-11</nap>
+            <tol>12:30</tol>
+            <ig>15:50</ig>
+        </idopont>
+        <helyszin>In/200</helyszin>
+        <oktato>Dr. Varga Attila Károly</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="2" típus="Nincs megadva">
+        <kurzusnev>Windows rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-09-11</nap>
+            <tol>16:00</tol>
+            <ig>19:20</ig>
+        </idopont>
+        <helyszin>In/103</helyszin>
+        <oktato>Dr. Wagner György</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="3" típus="Nincs megadva">
+        <kurzusnev>Mesterséges intelligencia alapok</kurzusnev>
+        <idopont>
+            <nap>2026-09-12</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>OnLine!</helyszin>
+        <oktato>Kunné Dr. Tamás Judit</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="4" típus="Nincs megadva">
+        <kurzusnev>Webes adatkezelő környezetek</kurzusnev>
+        <idopont>
+            <nap>2026-09-12</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>OnLine!</helyszin>
+        <oktato>Dr. Bednarik László</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="5" típus="Nincs megadva">
+        <kurzusnev>Elektrotechnika-elektronika</kurzusnev>
+        <idopont>
+            <nap>2026-09-18</nap>
+            <tol>16:00</tol>
+            <ig>19:20</ig>
+        </idopont>
+        <helyszin>X</helyszin>
+        <oktato>Szabó Norbert</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="6" típus="Nincs megadva">
+        <kurzusnev>UNIX rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-09-19</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>A1/307</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="7" típus="Nincs megadva">
+        <kurzusnev>Multimédia rendszerek</kurzusnev>
+        <idopont>
+            <nap>2026-09-19</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>In/200</helyszin>
+        <oktato>Dr. Varga Attila Károly</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="8" típus="Nincs megadva">
+        <kurzusnev>Elektrotechnika-elektronika</kurzusnev>
+        <idopont>
+            <nap>2026-09-25</nap>
+            <tol>16:00</tol>
+            <ig>19:20</ig>
+        </idopont>
+        <helyszin>X</helyszin>
+        <oktato>Szabó Norbert</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="9" típus="Nincs megadva">
+        <kurzusnev>Mesterséges intelligencia alapok</kurzusnev>
+        <idopont>
+            <nap>2026-09-26</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>OnLine!</helyszin>
+        <oktato>Kunné Dr. Tamás Judit</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="10" típus="Nincs megadva">
+        <kurzusnev>Windows rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-10-02</nap>
+            <tol>16:00</tol>
+            <ig>19:20</ig>
+        </idopont>
+        <helyszin>In/103</helyszin>
+        <oktato>Dr. Wagner György</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="11" típus="Nincs megadva">
+        <kurzusnev>Irányítástechnika</kurzusnev>
+        <idopont>
+            <nap>2026-10-03</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>In/214</helyszin>
+        <oktato>Simon Róbert</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="12" típus="Nincs megadva">
+        <kurzusnev>Műszaki szaknyelv</kurzusnev>
+        <idopont>
+            <nap>2026-10-09</nap>
+            <tol>14:10</tol>
+            <ig>18:20</ig>
+        </idopont>
+        <helyszin>A1/309</helyszin>
+        <oktato>Nyelvtől függően</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="13" típus="Nincs megadva">
+        <kurzusnev>UNIX rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-10-10</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>A1/319</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="14" típus="Nincs megadva">
+        <kurzusnev>Irányítástechnika</kurzusnev>
+        <idopont>
+            <nap>2026-10-10</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>In/200</helyszin>
+        <oktato>Simon Róbert</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="15" típus="Nincs megadva">
+        <kurzusnev>Webes adatkezelő környezetek</kurzusnev>
+        <idopont>
+            <nap>2026-10-16</nap>
+            <tol>12:30</tol>
+            <ig>15:50</ig>
+        </idopont>
+        <helyszin>OnLine!</helyszin>
+        <oktato>Dr. Bednarik László</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="16" típus="Nincs megadva">
+        <kurzusnev>Mesterséges intelligencia alapok</kurzusnev>
+        <idopont>
+            <nap>2026-10-17</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>XXXIII</helyszin>
+        <oktato>Fazekas Levente</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="17" típus="Nincs megadva">
+        <kurzusnev>Windows rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-10-17</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>In/101</helyszin>
+        <oktato>Dr. Wagner György</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="18" típus="Nincs megadva">
+        <kurzusnev>Irányítástechnika</kurzusnev>
+        <idopont>
+            <nap>2026-10-24</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>In/1</helyszin>
+        <oktato>Koics Dániel</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="19" típus="Nincs megadva">
+        <kurzusnev>Elektrotechnika-elektronika</kurzusnev>
+        <idopont>
+            <nap>2026-10-24</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>X</helyszin>
+        <oktato>Szabó Norbert</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="20" típus="Nincs megadva">
+        <kurzusnev>Webes adatkezelő környezetek</kurzusnev>
+        <idopont>
+            <nap>2026-11-06</nap>
+            <tol>12:30</tol>
+            <ig>15:50</ig>
+        </idopont>
+        <helyszin>OnLine!</helyszin>
+        <oktato>Dr. Bednarik László</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="21" típus="Nincs megadva">
+        <kurzusnev>UNIX rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-11-07</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>A1/204</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="22" típus="Nincs megadva">
+        <kurzusnev>Windows rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-11-07</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>In/101</helyszin>
+        <oktato>Dr. Wagner György</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="23" típus="Nincs megadva">
+        <kurzusnev>Műszaki szaknyelv</kurzusnev>
+        <idopont>
+            <nap>2026-11-13</nap>
+            <tol>14:10</tol>
+            <ig>18:20</ig>
+        </idopont>
+        <helyszin>A1/307</helyszin>
+        <oktato>Nyelvtől függően</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="24" típus="Nincs megadva">
+        <kurzusnev>Mobil programozási alapok</kurzusnev>
+        <idopont>
+            <nap>2026-11-14</nap>
+            <tol>08:30</tol>
+            <ig>15:10</ig>
+        </idopont>
+        <helyszin>In/103</helyszin>
+        <oktato>Agárdi Anita</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="25" típus="Nincs megadva">
+        <kurzusnev>Multimédia rendszerek</kurzusnev>
+        <idopont>
+            <nap>2026-11-20</nap>
+            <tol>12:30</tol>
+            <ig>15:50</ig>
+        </idopont>
+        <helyszin>In/200</helyszin>
+        <oktato>Dr. Varga Attila Károly</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="26" típus="Nincs megadva">
+        <kurzusnev>Mesterséges intelligencia alapok</kurzusnev>
+        <idopont>
+            <nap>2026-11-21</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>XXXIII</helyszin>
+        <oktato>Fazekas Levente</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="27" típus="Nincs megadva">
+        <kurzusnev>Irányítástechnika</kurzusnev>
+        <idopont>
+            <nap>2026-11-21</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>In/1</helyszin>
+        <oktato>Koics Dániel</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="28" típus="Nincs megadva">
+        <kurzusnev>Multimédia rendszerek</kurzusnev>
+        <idopont>
+            <nap>2026-11-27</nap>
+            <tol>12:30</tol>
+            <ig>15:50</ig>
+        </idopont>
+        <helyszin>In/200</helyszin>
+        <oktato>Dr. Varga Attila Károly</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="29" típus="Nincs megadva">
+        <kurzusnev>Elektrotechnika-elektronika</kurzusnev>
+        <idopont>
+            <nap>2026-11-28</nap>
+            <tol>08:30</tol>
+            <ig>11:50</ig>
+        </idopont>
+        <helyszin>X</helyszin>
+        <oktato>Szabó Norbert</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="30" típus="Nincs megadva">
+        <kurzusnev>UNIX rendszergazda</kurzusnev>
+        <idopont>
+            <nap>2026-11-28</nap>
+            <tol>12:20</tol>
+            <ig>15:40</ig>
+        </idopont>
+        <helyszin>A1/201</helyszin>
+        <oktato>Dr. Mileff Péter</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="31" típus="Nincs megadva">
+        <kurzusnev>Webes adatkezelő környezetek</kurzusnev>
+        <idopont>
+            <nap>2026-12-04</nap>
+            <tol>12:30</tol>
+            <ig>15:50</ig>
+        </idopont>
+        <helyszin>OnLine!</helyszin>
+        <oktato>Dr. Bednarik László</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+    <ora id="32" típus="Nincs megadva">
+        <kurzusnev>Mobil programozási alapok</kurzusnev>
+        <idopont>
+            <nap>2026-12-11</nap>
+            <tol>12:30</tol>
+            <ig>19:10</ig>
+        </idopont>
+        <helyszin>In/103</helyszin>
+        <oktato>Agárdi Anita</oktato>
+        <szak>Mérnökinformatikus BSc (BIL)</szak>
+    </ora>
+</IMWY5O_orarend>

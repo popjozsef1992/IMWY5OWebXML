@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<IMWY5O_Vendeglatas>
+    <Etterem Ekod="E01">
+        <Nev>Minta Étterem</Nev>
+        <Csillag>4</Csillag>
+        <Cim>
+            <Varos>Miskolc</Varos>
+            <Utca>Példa utca</Utca>
+            <Hazszam>1</Hazszam>
+        </Cim>
+        <Foszakacs Fkod="F01">
+            <Nev>Kovács Péter</Nev>
+            <Eletkor>42</Eletkor>
+            <Vegzettseg>Szakács</Vegzettseg>
+            <Vegzettseg>Mesterszakács</Vegzettseg>
+        </Foszakacs>
+        <Szakacs Szkod="SZ01">
+            <Nev>Nagy Anna</Nev>
+            <Reszleg>Melegkonyha</Reszleg>
+            <Vegzettseg>Szakács</Vegzettseg>
+        </Szakacs>
+        <Gyakornok Gykod="GY01">
+            <Nev>Kiss Bence</Nev>
+            <Gyakorlat>
+                <Kezdete>2026-09-12</Kezdete>
+                <Idotartama>3 hónap</Idotartama>
+            </Gyakorlat>
+            <Muszak>Délelőtt</Muszak>
+            <Muszak>Délután</Muszak>
+        </Gyakornok>
+    </Etterem>
+    <Vendeg Vkod="V01">
+        <Nev>Szabó Éva</Nev>
+        <Eletkor>35</Eletkor>
+        <Cim>
+            <Varos>Miskolc</Varos>
+            <Utca>Minta utca</Utca>
+            <Hazszam>2</Hazszam>
+        </Cim>
+    </Vendeg>
+    <Rendeles Ekod="E01" Vkod="V01">
+        <Osszeg>4500</Osszeg>
+        <Etel>Csirkepaprikás</Etel>
+    </Rendeles>
+</IMWY5O_Vendeglatas>

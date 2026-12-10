@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<konferencia>
+    <cím>Informatikai és technológiai konferencia</cím>
+    <hallgatók>
+        <hallgató>
+            <név>Kovács Péter</név>
+            <lakcím>3525 Miskolc, Példa utca 1.</lakcím>
+        </hallgató>
+        <hallgató>
+            <név>Nagy Anna</név>
+            <lakcím>3525 Miskolc, Minta utca 2.</lakcím>
+        </hallgató>
+    </hallgatók>
+    <helyszín>Miskolci Egyetem</helyszín>
+    <előadó>
+        <név>Dr. Kiss Gábor</név>
+        <adószám>12345678-1-05</adószám>
+        <lakcím>3525 Miskolc, Példa utca 3.</lakcím>
+    </előadó>
+    <dátum>2026-09-12</dátum>
+</konferencia>
