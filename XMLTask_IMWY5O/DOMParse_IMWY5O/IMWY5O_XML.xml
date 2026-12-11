@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <PCAlkatreszek xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:noNamespaceSchemaLocation="IMWY5O_XMLSchema.xsd">
+	<!-- CPU hűtők -->
     <CPU_huto cpu_huto_id="HU001">
         <gyarto>AMD</gyarto>
         <tipus>Wraith Stealth</tipus>
@@ -16,9 +17,11 @@
         <tipus>Wraith Spire</tipus>
         <rpm>2800</rpm>
     </CPU_huto>
+	<!-- CPU hűtők és CPU-k közötti kapcsolat -->
     <Csomagolt_huto cpu_huto_id="HU001" cpu_id="C001" />
     <Csomagolt_huto cpu_huto_id="HU002" cpu_id="C002" />
     <Csomagolt_huto cpu_huto_id="HU003" cpu_id="C003" />
+	<!-- CPU-k -->
     <CPU cpu_id="C001">
         <gyarto>AMD</gyarto>
         <model>Ryzen 5 5600</model>
@@ -40,10 +43,12 @@
         <magok_szama>6</magok_szama>
         <foglalat_tipus>AM4</foglalat_tipus>
     </CPU>
+	<!-- CPU tesztelés és CPU-k közötti kapcsolat -->
     <Teszteles cpu_id="C001" teszt_id="T001" />
     <Teszteles cpu_id="C001" teszt_id="T002" />
     <Teszteles cpu_id="C002" teszt_id="T003" />
     <Teszteles cpu_id="C003" teszt_id="T004" />
+	<!-- CPU tesztek -->
     <CPU_Teszt teszt_id="T001">
         <teszt_nev>Cinebench R23 Multi</teszt_nev>
         <eredmeny>11000</eredmeny>
@@ -80,6 +85,7 @@
             <nap>4</nap>
         </tesztelesi_datum>
     </CPU_Teszt>
+	<!-- CPU Kompatibilitások -->
     <Kompatibilis_CPU cpu_id="C001" alaplap_id="A001">
         <overclock_tamogatas>true</overclock_tamogatas>
     </Kompatibilis_CPU>
@@ -95,6 +101,7 @@
     <Kompatibilis_CPU cpu_id="C003" alaplap_id="A002">
         <overclock_tamogatas>true</overclock_tamogatas>
     </Kompatibilis_CPU>
+	<!-- Alaplapok -->
     <Alaplap alaplap_id="A001">
         <gyarto>MSI</gyarto>
         <model>B550-A PRO</model>
@@ -121,6 +128,7 @@
         <hattertar_csatlakozo>SATA</hattertar_csatlakozo>
         <hattertar_csatlakozo>M.2 NVMe</hattertar_csatlakozo>
     </Alaplap>
+	<!-- Memória kompatibilitások -->
     <Kompatibilis_MEM alaplap_id="A001" mem_id="M001">
         <tamogatott_orajel>3200</tamogatott_orajel>
     </Kompatibilis_MEM>
@@ -136,6 +144,7 @@
     <Kompatibilis_MEM alaplap_id="A003" mem_id="M003">
         <tamogatott_orajel>2666</tamogatott_orajel>
     </Kompatibilis_MEM>
+	<!-- Memóriák -->
     <Memoria mem_id="M001">
         <gyarto>Kingston</gyarto>
         <kapacitas>8</kapacitas>
@@ -154,6 +163,7 @@
         <foglalat_tipus>DDR4</foglalat_tipus>
         <orajel>2666</orajel>
     </Memoria>
+	<!-- Háttértár kompatibilitások -->
     <Kompatibilis_Hattertar alaplap_id="A001" hattertar_id="HT001">
         <adatatviteli_sebesseg>550</adatatviteli_sebesseg>
     </Kompatibilis_Hattertar>
@@ -169,6 +179,7 @@
     <Kompatibilis_Hattertar alaplap_id="A003" hattertar_id="HT002">
         <adatatviteli_sebesseg>3500</adatatviteli_sebesseg>
     </Kompatibilis_Hattertar>
+	<!-- Háttértárak -->
     <Hattertar hattertar_id="HT001">
         <gyarto>Samsung</gyarto>
         <kapacitas>1000</kapacitas>
