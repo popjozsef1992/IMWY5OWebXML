@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<PCAlkatreszek>
+<PCAlkatreszek xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="IMWY5O_XMLSchema.xsd">
     <CPU_huto cpu_huto_id="HU001">
         <gyarto>AMD</gyarto>
         <tipus>Wraith Stealth</tipus>
