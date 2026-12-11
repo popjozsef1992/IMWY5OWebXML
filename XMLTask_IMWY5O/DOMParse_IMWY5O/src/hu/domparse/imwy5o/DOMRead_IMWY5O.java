@@ -1,175 +1,77 @@
 package hu.domparse.imwy5o;
 
 import org.w3c.dom.*;
-
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.File;
-import java.io.PrintWriter;
-import java.nio.charset.StandardCharsets;
+
 
 public class DOMRead_IMWY5O {
-    public static void main(String[] args) {
+     static void main(String[] args) {
 
         try {
-
-            // XML dokumentum beolvasása
-            File xmlFile = new File("IMWY5O_XML.xml");
-
-            DocumentBuilderFactory factory =
+            // XML beolvasasa
+            DocumentBuilderFactory dbf =
                     DocumentBuilderFactory.newInstance();
 
-            DocumentBuilder builder = factory.newDocumentBuilder();
+            DocumentBuilder db = dbf.newDocumentBuilder();
+            Document dom = db.parse(new File("IMWY5O_XML.xml"));
 
-            Document doc = builder.parse(xmlFile);
-            doc.getDocumentElement().normalize();
+            Node root = dom.getDocumentElement();
 
-            Element root = doc.getDocumentElement();
+            System.out.println(root.getNodeName());
 
-            StringBuilder output = new StringBuilder();
+            // Gyerekelemek bejarasa
+            for (int i = 0; i < root.getChildNodes().getLength(); i++) {
 
-            output.append("PC ALKATRÉSZEK ADATAI\n");
-            output.append("============================\n");
+                Node elem = root.getChildNodes().item(i);
 
-            NodeList nodes = root.getChildNodes();
-            NodeList cpuLista = doc.getElementsByTagName("CPU");
+                if (elem.getNodeType() == Node.ELEMENT_NODE) {
 
-            // XML elemek feldolgozása
-            for (int i = 0; i < nodes.getLength(); i++) {
+                    System.out.println("\n" + elem.getNodeName());
 
-                if (nodes.item(i).getNodeType() == Node.ELEMENT_NODE) {
+                    // Attributumok kiirasa
+                    for (int j = 0; j < elem.getAttributes().getLength(); j++) {
 
-                    Element elem = (Element) nodes.item(i);
+                        Node attr = elem.getAttributes().item(j);
 
-                    String nev = elem.getTagName();
-
-                    // Modellnév lekérése
-                    if (elem.getElementsByTagName("model").getLength() > 0) {
-
-                        nev = elem.getElementsByTagName("model")
-                                .item(0).getTextContent();
-
-                    } else if (elem.getTagName().equals("CPUteszt")
-                            || elem.getTagName().equals("CPUhűtő")) {
-
-                        // Kapcsolódó processzor modellnevének keresése
-                        String cpuModel = "Ismeretlen processzor";
-
-                        for (int j = 0; j < cpuLista.getLength(); j++) {
-
-                            Element cpu = (Element) cpuLista.item(j);
-
-                            if (cpu.getAttribute("cpu_id")
-                                    .equals(elem.getAttribute("cpu_id"))) {
-
-                                cpuModel = cpu.getElementsByTagName("model")
-                                        .item(0).getTextContent();
-
-                                break;
-                            }
-                        }
-
-                        if (elem.getTagName().equals("CPUteszt")) {
-
-                            nev = cpuModel + " - "
-                                    + elem.getElementsByTagName("teszt_nev")
-                                    .item(0).getTextContent();
-
-                        } else {
-
-                            nev = elem.getElementsByTagName("tipus")
-                                    .item(0).getTextContent()
-                                    + " - " + cpuModel;
-                        }
-
-                    } else if (elem.getElementsByTagName("gyarto")
-                            .getLength() > 0) {
-
-                        nev = elem.getElementsByTagName("gyarto")
-                                .item(0).getTextContent();
-
-                        if (elem.getElementsByTagName("kapacitas")
-                                .getLength() > 0) {
-
-                            nev += " " + elem.getElementsByTagName("kapacitas")
-                                    .item(0).getTextContent() + " GB";
-                        }
+                        System.out.println(attr.getNodeName() + ": "
+                                + attr.getNodeValue());
                     }
 
-                    // Blokk fejlécének kiírása
-                    output.append("\n----------------------------\n");
-                    output.append(elem.getTagName())
-                            .append(" - ").append(nev).append("\n");
-                    output.append("----------------------------\n");
+                    // Tulajdonsagok kiirasa
+                    for (int j = 0; j < elem.getChildNodes().getLength(); j++) {
 
-                    NodeList children = elem.getChildNodes();
+                        Node gyerek = elem.getChildNodes().item(j);
 
-                    // Gyermekelemek feldolgozása
-                    for (int j = 0; j < children.getLength(); j++) {
+                        if (gyerek.getNodeType() == Node.ELEMENT_NODE) {
 
-                        if (children.item(j).getNodeType()
-                                == Node.ELEMENT_NODE) {
+                            if (gyerek.getNodeName().equals("tesztelesi_datum")) {
 
-                            Element child = (Element) children.item(j);
+                                System.out.println(gyerek.getNodeName());
 
-                            // Összetett dátum feldolgozása
-                            if (child.getTagName()
-                                    .equals("tesztelesi_datum")) {
+                                for (int k = 0; k < gyerek.getChildNodes().getLength(); k++) {
 
-                                String ev = child.getElementsByTagName("ev")
-                                        .item(0).getTextContent();
+                                    Node datum = gyerek.getChildNodes().item(k);
 
-                                String honap = child.getElementsByTagName("honap")
-                                        .item(0).getTextContent();
-
-                                String nap = child.getElementsByTagName("nap")
-                                        .item(0).getTextContent();
-
-                                output.append("Tesztelési dátum: ")
-                                        .append(ev).append(".")
-                                        .append(honap).append(".")
-                                        .append(nap).append(".\n");
+                                    if (datum.getNodeType() == Node.ELEMENT_NODE) {
+                                        System.out.println(datum.getNodeName()
+                                                + ": " + datum.getTextContent());
+                                    }
+                                }
 
                             } else {
-
-                                output.append(child.getTagName())
-                                        .append(": ")
-                                        .append(child.getTextContent())
-                                        .append("\n");
+                                System.out.println(gyerek.getNodeName()
+                                        + ": " + gyerek.getTextContent());
                             }
                         }
-                    }
-
-                    // Azonosítók kiírása a blokk végén
-                    NamedNodeMap attributes = elem.getAttributes();
-
-                    for (int j = 0; j < attributes.getLength(); j++) {
-
-                        Node attribute = attributes.item(j);
-
-                        output.append(attribute.getNodeName())
-                                .append(": ")
-                                .append(attribute.getNodeValue())
-                                .append("\n");
                     }
                 }
             }
 
-            // Konzolos megjelenítés
-            System.out.println(output);
-
-            // Adatok mentése szöveges fájlba
-            try (PrintWriter writer = new PrintWriter(
-                    "DOMReadIMWY5O.txt", "UTF-8")) {
-
-                writer.print(output);
-            }
-
-            System.out.println("A fájl mentése sikeres!");
-
         } catch (Exception e) {
-
-            e.printStackTrace();
+            System.out.println(e.getMessage());
         }
     }
+
 }
