@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+    <!-- Saját azonosító típus -->
+    <xs:element name="PCAlkatreszek">
+        <xs:complexType>
+            <xs:sequence>
+                <!-- CPU_huto -->
+                <xs:element name="CPU_huto" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="gyarto" type="xs:string"/>
+                            <xs:element name="tipus" type="xs:string"/>
+                            <xs:element name="rpm" type="xs:positiveInteger"/>
+                        </xs:sequence>
+                        <xs:attribute name="cpu_huto_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Csomagolt_huto -->
+                <xs:element name="Csomagolt_huto" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:attribute name="cpu_huto_id" type="xs:string" use="required"/>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- CPU -->
+                <xs:element name="CPU" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="gyarto" type="xs:string"/>
+                            <xs:element name="model" type="xs:string"/>
+                            <xs:element name="orajel_ghz" type="xs:decimal"/>
+                            <xs:element name="magok_szama" type="xs:positiveInteger"/>
+                            <xs:element name="foglalat_tipus" type="xs:string"/>
+                        </xs:sequence>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Teszteles -->
+                <xs:element name="Teszteles" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
+                        <xs:attribute name="teszt_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- CPU_Teszt -->
+                <xs:element name="CPU_Teszt" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="teszt_nev" type="xs:string"/>
+                            <xs:element name="eredmeny" type="xs:nonNegativeInteger"/>
+                            <!-- Összetett tulajdonság -->
+                            <xs:element name="tesztelesi_datum">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="ev" type="xs:integer"/>
+                                        <xs:element name="honap">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="1"/>
+                                                    <xs:maxInclusive value="12"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="nap">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="1"/>
+                                                    <xs:maxInclusive value="31"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="teszt_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Kompatibilis_CPU -->
+                <xs:element name="Kompatibilis_CPU" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="overclock_tamogatas" type="xs:boolean"/>
+                        </xs:sequence>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Alaplap -->
+                <xs:element name="Alaplap" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="gyarto" type="xs:string"/>
+                            <xs:element name="model" type="xs:string"/>
+                            <xs:element name="cpu_foglalat" type="xs:string"/>
+                            <xs:element name="memoria_foglalat" type="xs:string"/>
+                            <!-- Többértékű tulajdonság -->
+                            <xs:element name="hattertar_csatlakozo" type="xs:string" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Kompatibilis_MEM -->
+                <xs:element name="Kompatibilis_MEM" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="tamogatott_orajel" type="xs:positiveInteger"/>
+                        </xs:sequence>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
+                        <xs:attribute name="mem_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Memoria -->
+                <xs:element name="Memoria" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="gyarto" type="xs:string"/>
+                            <xs:element name="kapacitas" type="xs:positiveInteger"/>
+                            <xs:element name="foglalat_tipus" type="xs:string"/>
+                            <xs:element name="orajel" type="xs:positiveInteger"/>
+                        </xs:sequence>
+                        <xs:attribute name="mem_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Kompatibilis_Hattertar -->
+                <xs:element name="Kompatibilis_Hattertar" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="adatatviteli_sebesseg" type="xs:positiveInteger"/>
+                        </xs:sequence>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
+                        <xs:attribute name="hattertar_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+                <!-- Hattertar -->
+                <xs:element name="Hattertar" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="gyarto" type="xs:string"/>
+                            <xs:element name="kapacitas" type="xs:positiveInteger"/>
+                            <xs:element name="csatlakozo" type="xs:string"/>
+                        </xs:sequence>
+                        <xs:attribute name="hattertar_id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+        <!-- Egyedek elsődleges kulcsai -->
+        <xs:key name="CPU_huto_kulcs">
+            <xs:selector xpath="CPU_huto"/>
+            <xs:field xpath="@cpu_huto_id"/>
+        </xs:key>
+        <xs:key name="CPU_kulcs">
+            <xs:selector xpath="CPU"/>
+            <xs:field xpath="@cpu_id"/>
+        </xs:key>
+        <xs:key name="CPU_Teszt_kulcs">
+            <xs:selector xpath="CPU_Teszt"/>
+            <xs:field xpath="@teszt_id"/>
+        </xs:key>
+        <xs:key name="Alaplap_kulcs">
+            <xs:selector xpath="Alaplap"/>
+            <xs:field xpath="@alaplap_id"/>
+        </xs:key>
+        <xs:key name="Memoria_kulcs">
+            <xs:selector xpath="Memoria"/>
+            <xs:field xpath="@mem_id"/>
+        </xs:key>
+        <xs:key name="Hattertar_kulcs">
+            <xs:selector xpath="Hattertar"/>
+            <xs:field xpath="@hattertar_id"/>
+        </xs:key>
+        <!-- Kapcsolatok kulcsai -->
+        <xs:key name="Csomagolt_huto_cpu_huto_id_kulcs">
+            <xs:selector xpath="Csomagolt_huto"/>
+            <xs:field xpath="@cpu_huto_id"/>
+        </xs:key>
+        <xs:key name="Csomagolt_huto_cpu_id_kulcs">
+            <xs:selector xpath="Csomagolt_huto"/>
+            <xs:field xpath="@cpu_id"/>
+        </xs:key>
+        <xs:key name="Teszteles_kulcs">
+            <xs:selector xpath="Teszteles"/>
+            <xs:field xpath="@teszt_id"/>
+        </xs:key>
+        <xs:key name="Kompatibilis_CPU_kulcs">
+            <xs:selector xpath="Kompatibilis_CPU"/>
+            <xs:field xpath="@cpu_id"/>
+            <xs:field xpath="@alaplap_id"/>
+        </xs:key>
+        <xs:key name="Kompatibilis_MEM_kulcs">
+            <xs:selector xpath="Kompatibilis_MEM"/>
+            <xs:field xpath="@alaplap_id"/>
+            <xs:field xpath="@mem_id"/>
+        </xs:key>
+        <xs:key name="Kompatibilis_Hattertar_kulcs">
+            <xs:selector xpath="Kompatibilis_Hattertar"/>
+            <xs:field xpath="@alaplap_id"/>
+            <xs:field xpath="@hattertar_id"/>
+        </xs:key>
+        <!-- Idegen kulcsok -->
+        <xs:keyref name="Csomagolt_huto_cpu_huto_id_hivatkozas" refer="CPU_huto_kulcs">
+            <xs:selector xpath="Csomagolt_huto"/>
+            <xs:field xpath="@cpu_huto_id"/>
+        </xs:keyref>
+        <xs:keyref name="Csomagolt_huto_cpu_id_hivatkozas" refer="CPU_kulcs">
+            <xs:selector xpath="Csomagolt_huto"/>
+            <xs:field xpath="@cpu_id"/>
+        </xs:keyref>
+        <xs:keyref name="Teszteles_cpu_id_hivatkozas" refer="CPU_kulcs">
+            <xs:selector xpath="Teszteles"/>
+            <xs:field xpath="@cpu_id"/>
+        </xs:keyref>
+        <xs:keyref name="Teszteles_teszt_id_hivatkozas" refer="CPU_Teszt_kulcs">
+            <xs:selector xpath="Teszteles"/>
+            <xs:field xpath="@teszt_id"/>
+        </xs:keyref>
+        <xs:keyref name="Kompatibilis_CPU_cpu_id_hivatkozas" refer="CPU_kulcs">
+            <xs:selector xpath="Kompatibilis_CPU"/>
+            <xs:field xpath="@cpu_id"/>
+        </xs:keyref>
+        <xs:keyref name="Kompatibilis_CPU_alaplap_id_hivatkozas" refer="Alaplap_kulcs">
+            <xs:selector xpath="Kompatibilis_CPU"/>
+            <xs:field xpath="@alaplap_id"/>
+        </xs:keyref>
+        <xs:keyref name="Kompatibilis_MEM_alaplap_id_hivatkozas" refer="Alaplap_kulcs">
+            <xs:selector xpath="Kompatibilis_MEM"/>
+            <xs:field xpath="@alaplap_id"/>
+        </xs:keyref>
+        <xs:keyref name="Kompatibilis_MEM_mem_id_hivatkozas" refer="Memoria_kulcs">
+            <xs:selector xpath="Kompatibilis_MEM"/>
+            <xs:field xpath="@mem_id"/>
+        </xs:keyref>
+        <xs:keyref name="Kompatibilis_Hattertar_alaplap_id_hivatkozas" refer="Alaplap_kulcs">
+            <xs:selector xpath="Kompatibilis_Hattertar"/>
+            <xs:field xpath="@alaplap_id"/>
+        </xs:keyref>
+        <xs:keyref name="Kompatibilis_Hattertar_hattertar_id_hivatkozas" refer="Hattertar_kulcs">
+            <xs:selector xpath="Kompatibilis_Hattertar"/>
+            <xs:field xpath="@hattertar_id"/>
+        </xs:keyref>
+    </xs:element>
+</xs:schema>
