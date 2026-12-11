@@ -1,15 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
     <!-- Saját azonosító típus -->
-    <xs:simpleType name="AzonositoTipus">
-        <xs:restriction base="xs:string">
-            <xs:minLength value="1"/>
-        </xs:restriction>
-    </xs:simpleType>
     <xs:element name="PCAlkatreszek">
         <xs:complexType>
             <xs:sequence>
-                <!-- CPU_huto – egyed -->
+                <!-- CPU_huto -->
                 <xs:element name="CPU_huto" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
@@ -17,17 +12,17 @@
                             <xs:element name="tipus" type="xs:string"/>
                             <xs:element name="rpm" type="xs:positiveInteger"/>
                         </xs:sequence>
-                        <xs:attribute name="cpu_huto_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="cpu_huto_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Csomagolt_huto – kapcsolat -->
+                <!-- Csomagolt_huto -->
                 <xs:element name="Csomagolt_huto" maxOccurs="unbounded">
                     <xs:complexType>
-                        <xs:attribute name="cpu_huto_id" type="AzonositoTipus" use="required"/>
-                        <xs:attribute name="cpu_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="cpu_huto_id" type="xs:string" use="required"/>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- CPU – egyed -->
+                <!-- CPU -->
                 <xs:element name="CPU" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
@@ -37,17 +32,17 @@
                             <xs:element name="magok_szama" type="xs:positiveInteger"/>
                             <xs:element name="foglalat_tipus" type="xs:string"/>
                         </xs:sequence>
-                        <xs:attribute name="cpu_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Teszteles – kapcsolat -->
+                <!-- Teszteles -->
                 <xs:element name="Teszteles" maxOccurs="unbounded">
                     <xs:complexType>
-                        <xs:attribute name="cpu_id" type="AzonositoTipus" use="required"/>
-                        <xs:attribute name="teszt_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
+                        <xs:attribute name="teszt_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- CPU_Teszt – egyed -->
+                <!-- CPU_Teszt -->
                 <xs:element name="CPU_Teszt" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
@@ -78,20 +73,20 @@
                                 </xs:complexType>
                             </xs:element>
                         </xs:sequence>
-                        <xs:attribute name="teszt_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="teszt_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Kompatibilis_CPU – kapcsolat -->
+                <!-- Kompatibilis_CPU -->
                 <xs:element name="Kompatibilis_CPU" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
                             <xs:element name="overclock_tamogatas" type="xs:boolean"/>
                         </xs:sequence>
-                        <xs:attribute name="cpu_id" type="AzonositoTipus" use="required"/>
-                        <xs:attribute name="alaplap_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Alaplap – egyed -->
+                <!-- Alaplap -->
                 <xs:element name="Alaplap" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
@@ -102,20 +97,20 @@
                             <!-- Többértékű tulajdonság -->
                             <xs:element name="hattertar_csatlakozo" type="xs:string" maxOccurs="unbounded"/>
                         </xs:sequence>
-                        <xs:attribute name="alaplap_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Kompatibilis_MEM – kapcsolat -->
+                <!-- Kompatibilis_MEM -->
                 <xs:element name="Kompatibilis_MEM" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
                             <xs:element name="tamogatott_orajel" type="xs:positiveInteger"/>
                         </xs:sequence>
-                        <xs:attribute name="alaplap_id" type="AzonositoTipus" use="required"/>
-                        <xs:attribute name="mem_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
+                        <xs:attribute name="mem_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Memoria – egyed -->
+                <!-- Memoria -->
                 <xs:element name="Memoria" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
@@ -124,20 +119,20 @@
                             <xs:element name="foglalat_tipus" type="xs:string"/>
                             <xs:element name="orajel" type="xs:positiveInteger"/>
                         </xs:sequence>
-                        <xs:attribute name="mem_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="mem_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Kompatibilis_Hattertar – kapcsolat -->
+                <!-- Kompatibilis_Hattertar -->
                 <xs:element name="Kompatibilis_Hattertar" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
                             <xs:element name="adatatviteli_sebesseg" type="xs:positiveInteger"/>
                         </xs:sequence>
-                        <xs:attribute name="alaplap_id" type="AzonositoTipus" use="required"/>
-                        <xs:attribute name="hattertar_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="alaplap_id" type="xs:string" use="required"/>
+                        <xs:attribute name="hattertar_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
-                <!-- Hattertar – egyed -->
+                <!-- Hattertar -->
                 <xs:element name="Hattertar" maxOccurs="unbounded">
                     <xs:complexType>
                         <xs:sequence>
@@ -145,7 +140,7 @@
                             <xs:element name="kapacitas" type="xs:positiveInteger"/>
                             <xs:element name="csatlakozo" type="xs:string"/>
                         </xs:sequence>
-                        <xs:attribute name="hattertar_id" type="AzonositoTipus" use="required"/>
+                        <xs:attribute name="hattertar_id" type="xs:string" use="required"/>
                     </xs:complexType>
                 </xs:element>
             </xs:sequence>
