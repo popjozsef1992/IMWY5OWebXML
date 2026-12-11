@@ -4,70 +4,65 @@ import org.w3c.dom.*;
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.File;
+import java.io.FileOutputStream;
+import java.io.PrintWriter;
 
 
 public class DOMRead_IMWY5O {
-     static void main(String[] args) {
+    public static void main(String[] args) {
 
         try {
             // XML beolvasasa
-            DocumentBuilderFactory dbf =
-                    DocumentBuilderFactory.newInstance();
-
+            DocumentBuilderFactory dbf = DocumentBuilderFactory.newInstance();
             DocumentBuilder db = dbf.newDocumentBuilder();
             Document dom = db.parse(new File("IMWY5O_XML.xml"));
 
             Node root = dom.getDocumentElement();
+            String szoveg = root.getNodeName() + "\n";
+            NodeList lista = root.getChildNodes();
 
-            System.out.println(root.getNodeName());
-
-            // Gyerekelemek bejarasa
-            for (int i = 0; i < root.getChildNodes().getLength(); i++) {
-
-                Node elem = root.getChildNodes().item(i);
+            // Elemek bejarasa
+            for (int i = 0; i < lista.getLength(); i++) {
+                Node elem = lista.item(i);
 
                 if (elem.getNodeType() == Node.ELEMENT_NODE) {
+                    szoveg += "\n" + elem.getNodeName() + "\n";
 
-                    System.out.println("\n" + elem.getNodeName());
-
-                    // Attributumok kiirasa
+                    // Attributumok
                     for (int j = 0; j < elem.getAttributes().getLength(); j++) {
-
                         Node attr = elem.getAttributes().item(j);
-
-                        System.out.println(attr.getNodeName() + ": "
-                                + attr.getNodeValue());
+                        szoveg += attr.getNodeName() + ": " + attr.getNodeValue() + "\n";
                     }
 
-                    // Tulajdonsagok kiirasa
-                    for (int j = 0; j < elem.getChildNodes().getLength(); j++) {
+                    // Tulajdonsagok
+                    NodeList gyerekek = elem.getChildNodes();
 
-                        Node gyerek = elem.getChildNodes().item(j);
+                    for (int j = 0; j < gyerekek.getLength(); j++) {
+                        Node gyerek = gyerekek.item(j);
 
                         if (gyerek.getNodeType() == Node.ELEMENT_NODE) {
-
                             if (gyerek.getNodeName().equals("tesztelesi_datum")) {
+                                NodeList datum = gyerek.getChildNodes();
 
-                                System.out.println(gyerek.getNodeName());
+                                for (int k = 0; k < datum.getLength(); k++) {
+                                    Node adat = datum.item(k);
 
-                                for (int k = 0; k < gyerek.getChildNodes().getLength(); k++) {
-
-                                    Node datum = gyerek.getChildNodes().item(k);
-
-                                    if (datum.getNodeType() == Node.ELEMENT_NODE) {
-                                        System.out.println(datum.getNodeName()
-                                                + ": " + datum.getTextContent());
-                                    }
+                                    if (adat.getNodeType() == Node.ELEMENT_NODE)
+                                        szoveg += adat.getNodeName() + ": " + adat.getTextContent() + "\n";
                                 }
-
                             } else {
-                                System.out.println(gyerek.getNodeName()
-                                        + ": " + gyerek.getTextContent());
+                                szoveg += gyerek.getNodeName() + ": " + gyerek.getTextContent() + "\n";
                             }
                         }
                     }
                 }
             }
+
+            // Kiiras es mentes
+            System.out.println(szoveg);
+            PrintWriter writer = new PrintWriter("DOMReadIMWY5O.txt", "UTF-8");
+            writer.print(szoveg);
+            writer.close();
 
         } catch (Exception e) {
             System.out.println(e.getMessage());

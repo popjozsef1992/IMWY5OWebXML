@@ -1,0 +1,246 @@
+PCAlkatreszek
+
+CPU_huto
+cpu_huto_id: HU001
+gyarto: AMD
+tipus: Wraith Stealth
+rpm: 2600
+
+CPU_huto
+cpu_huto_id: HU002
+gyarto: AMD
+tipus: Wraith Stealth
+rpm: 2600
+
+CPU_huto
+cpu_huto_id: HU003
+gyarto: AMD
+tipus: Wraith Spire
+rpm: 2800
+
+Csomagolt_huto
+cpu_huto_id: HU001
+cpu_id: C001
+
+Csomagolt_huto
+cpu_huto_id: HU002
+cpu_id: C002
+
+Csomagolt_huto
+cpu_huto_id: HU003
+cpu_id: C003
+
+CPU
+cpu_id: C001
+gyarto: AMD
+model: Ryzen 5 5600
+orajel_ghz: 3.5
+magok_szama: 6
+foglalat_tipus: AM4
+
+CPU
+cpu_id: C002
+gyarto: AMD
+model: Ryzen 5 5500
+orajel_ghz: 3.6
+magok_szama: 6
+foglalat_tipus: AM4
+
+CPU
+cpu_id: C003
+gyarto: AMD
+model: Ryzen 5 3600X
+orajel_ghz: 3.8
+magok_szama: 6
+foglalat_tipus: AM4
+
+Teszteles
+cpu_id: C001
+teszt_id: T001
+
+Teszteles
+cpu_id: C001
+teszt_id: T002
+
+Teszteles
+cpu_id: C002
+teszt_id: T003
+
+Teszteles
+cpu_id: C003
+teszt_id: T004
+
+CPU_Teszt
+teszt_id: T001
+teszt_nev: Cinebench R23 Multi
+eredmeny: 11000
+ev: 2026
+honap: 12
+nap: 1
+
+CPU_Teszt
+teszt_id: T002
+teszt_nev: Cinebench R23 Single
+eredmeny: 1450
+ev: 2026
+honap: 12
+nap: 2
+
+CPU_Teszt
+teszt_id: T003
+teszt_nev: Cinebench R23 Multi
+eredmeny: 10000
+ev: 2026
+honap: 12
+nap: 3
+
+CPU_Teszt
+teszt_id: T004
+teszt_nev: Cinebench R23 Multi
+eredmeny: 9500
+ev: 2026
+honap: 12
+nap: 4
+
+Kompatibilis_CPU
+alaplap_id: A001
+cpu_id: C001
+overclock_tamogatas: true
+
+Kompatibilis_CPU
+alaplap_id: A002
+cpu_id: C001
+overclock_tamogatas: true
+
+Kompatibilis_CPU
+alaplap_id: A001
+cpu_id: C002
+overclock_tamogatas: true
+
+Kompatibilis_CPU
+alaplap_id: A003
+cpu_id: C002
+overclock_tamogatas: false
+
+Kompatibilis_CPU
+alaplap_id: A002
+cpu_id: C003
+overclock_tamogatas: true
+
+Alaplap
+alaplap_id: A001
+gyarto: MSI
+model: B550-A PRO
+cpu_foglalat: AM4
+memoria_foglalat: DDR4
+hattertar_csatlakozo: SATA
+hattertar_csatlakozo: M.2 NVMe
+hattertar_csatlakozo: M.2 SATA
+
+Alaplap
+alaplap_id: A002
+gyarto: ASUS
+model: TUF GAMING B450-PLUS II
+cpu_foglalat: AM4
+memoria_foglalat: DDR4
+hattertar_csatlakozo: SATA
+hattertar_csatlakozo: M.2 NVMe
+hattertar_csatlakozo: M.2 SATA
+
+Alaplap
+alaplap_id: A003
+gyarto: Gigabyte
+model: A520M S2H
+cpu_foglalat: AM4
+memoria_foglalat: DDR4
+hattertar_csatlakozo: SATA
+hattertar_csatlakozo: M.2 NVMe
+
+Kompatibilis_MEM
+alaplap_id: A001
+mem_id: M001
+tamogatott_orajel: 3200
+
+Kompatibilis_MEM
+alaplap_id: A001
+mem_id: M002
+tamogatott_orajel: 3600
+
+Kompatibilis_MEM
+alaplap_id: A002
+mem_id: M001
+tamogatott_orajel: 3200
+
+Kompatibilis_MEM
+alaplap_id: A002
+mem_id: M003
+tamogatott_orajel: 2666
+
+Kompatibilis_MEM
+alaplap_id: A003
+mem_id: M003
+tamogatott_orajel: 2666
+
+Memoria
+mem_id: M001
+gyarto: Kingston
+kapacitas: 8
+foglalat_tipus: DDR4
+orajel: 3200
+
+Memoria
+mem_id: M002
+gyarto: Corsair
+kapacitas: 16
+foglalat_tipus: DDR4
+orajel: 3600
+
+Memoria
+mem_id: M003
+gyarto: Crucial
+kapacitas: 8
+foglalat_tipus: DDR4
+orajel: 2666
+
+Kompatibilis_Hattertar
+alaplap_id: A001
+hattertar_id: HT001
+adatatviteli_sebesseg: 550
+
+Kompatibilis_Hattertar
+alaplap_id: A001
+hattertar_id: HT002
+adatatviteli_sebesseg: 3500
+
+Kompatibilis_Hattertar
+alaplap_id: A002
+hattertar_id: HT001
+adatatviteli_sebesseg: 550
+
+Kompatibilis_Hattertar
+alaplap_id: A002
+hattertar_id: HT003
+adatatviteli_sebesseg: 500
+
+Kompatibilis_Hattertar
+alaplap_id: A003
+hattertar_id: HT002
+adatatviteli_sebesseg: 3500
+
+Hattertar
+hattertar_id: HT001
+gyarto: Samsung
+kapacitas: 1000
+csatlakozo: SATA
+
+Hattertar
+hattertar_id: HT002
+gyarto: Western Digital
+kapacitas: 1000
+csatlakozo: M.2 NVMe
+
+Hattertar
+hattertar_id: HT003
+gyarto: Kingston
+kapacitas: 500
+csatlakozo: SATA
