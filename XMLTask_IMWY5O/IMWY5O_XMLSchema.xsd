@@ -35,7 +35,7 @@
                             <xs:element name="magok_szama" type="xs:positiveInteger"/>
                             <xs:element name="foglalat_tipus" type="xs:string"/>
                         </xs:sequence>
-                        <xs:attribute name="cpu_id" type="xs:string" use="required"/>
+                       <xs:attribute name="cpu_id" type="azonositoTipus" use="required"/>
                     </xs:complexType>
                 </xs:element>
                 <!-- Teszteles -->
