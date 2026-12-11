@@ -74,7 +74,7 @@ public class DOMModify_IMWY5O {
             memoria.appendChild(foglalat);
 
             Element orajel = dom.createElement("orajel");
-            orajel.setTextContent("3200 lett hozzáadva");
+            orajel.setTextContent("3200");
             memoria.appendChild(orajel);
 
             Node hattertar = dom.getElementsByTagName("Kompatibilis_Hattertar")
